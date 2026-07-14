@@ -1,0 +1,19 @@
+# KiCadの自動バックアップ・ロック・個人設定は、設計本体ではないため追跡しない。
+*-backups/
+~*.lck
+_autosave-*
+*.kicad_prl
+*.bak
+
+# KiCadや外部ルータが再生成するキャッシュ・中間ファイルを除外する。
+fp-info-cache
+*.dsn
+*.ses
+*.rpt
+
+# 展開済みGerberは確定ZIPと重複するため追跡しない。
+icart_supply_board_gerber/
+
+# Pythonの実行時生成物を除外する。
+__pycache__/
+*.py[cod]
